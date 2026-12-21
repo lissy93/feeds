@@ -32,11 +32,11 @@
 
 ## GitHub [![GitHub - @Lissy93](https://img.shields.io/badge/-Lissy93-3a3a3a?style=flat&logo=GitHub&logoColor=white)](https://github.com/Lissy93 "GitHub - @Lissy93") [![RSS Feed](https://img.shields.io/badge/-RSS-FFF?style=flat&logo=rss&logoColor=FFA500)](https://raw.githubusercontent.com/Lissy93/feeds/main/github.atom)
 <!-- github-feed start -->
-- `19 Dec 2026` - **[lissy93 closed an issue in dashy](https://github.com/lissy93/dashy/issues/2457)**
-- `19 Dec 2026` - **[lissy93 contributed to lissy93/dashy](https://github.com/lissy93/dashy/pull/2489)**
-- `19 Dec 2026` - **[lissy93 commented on an issue in dashy](https://github.com/lissy93/dashy/issues/2457#issuecomment-7876052141)**
-- `19 Dec 2026` - **[lissy93 contributed to lissy93/dashy](https://github.com/lissy93/dashy/pull/2489)**
-- `19 Dec 2026` - **[lissy93 commented on pull request lissy93/dashy#2459](https://github.com/lissy93/dashy/pull/2459#discussion_r4989889435)**
+- `20 Dec 2026` - **[lissy93 commented on pull request lissy93/email-comparison#72](https://github.com/lissy93/email-comparison/pull/72#discussion_r4995279625)**
+- `20 Dec 2026` - **[lissy93 closed an issue in dashy](https://github.com/lissy93/dashy/issues/2455)**
+- `20 Dec 2026` - **[lissy93 contributed to lissy93/dashy](https://github.com/lissy93/dashy/pull/2492)**
+- `20 Dec 2026` - **[lissy93 closed a pull request in awesome-privacy](https://github.com/lissy93/awesome-privacy/pull/957)**
+- `20 Dec 2026` - **[lissy93 contributed to lissy93/dashy](https://github.com/lissy93/dashy/pull/2492)**
 <!-- github-feed end -->
 
 ## YouTube [![YouTube - Alicia Sykes](https://img.shields.io/badge/-Alicia_Sykes-FF0000?style=flat&logo=youtube&logoColor=white)](https://youtube.com/@AliciaSykes "YouTube - Alicia Sykes") [![RSS Feed](https://img.shields.io/badge/-RSS-FFF?style=flat&logo=rss&logoColor=FFA500)](https://raw.githubusercontent.com/Lissy93/feeds/main/youtube.atom)
