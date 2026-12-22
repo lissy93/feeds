@@ -2,11 +2,11 @@
 
 ## Blog [![Notes - notes.aliciasykes.com](https://img.shields.io/badge/-Notes-262654?style=flat&logo=micro.blog&logoColor=white)](https://notes.aliciasykes.com "Personal Blog - notes.aliciasykes.com") [![RSS Feed](https://img.shields.io/badge/-RSS-FFF?style=flat&logo=rss&logoColor=FFA500)](https://raw.githubusercontent.com/Lissy93/feeds/main/blog.atom)
 <!-- blog-feed start -->
-- `17 Apr 2024` - **[Astro is pretty cool 🆒](https://notes.aliciasykes.com/51203/astro-is-pretty-cool)**
-- `13 Feb 2024` - **[My thoughts on Tailwind 🍃](https://notes.aliciasykes.com/49557/my-thoughts-on-tailwind)**
-- `12 Dec 2023` - **[Project Ideas: Agile 💡](https://notes.aliciasykes.com/48239/project-ideas-agile)**
-- ` 4 Dec 2023` - **[Trying out Solid.js 🍰](https://notes.aliciasykes.com/48068/trying-out-solid-js)**
-- `19 Nov 2023` - **[50 ways to bring in extra cash as a developer  💰](https://notes.aliciasykes.com/47804/50-ways-to-bring-in-extra-cash-as-a-developer)**
+- `17 Apr 2024` - **[Astro is pretty cool 🆒](https://notes.aliciasykes.com/code/astro-is-pretty-cool)**
+- `13 Feb 2024` - **[My thoughts on Tailwind 🍃](https://notes.aliciasykes.com/code/my-thoughts-on-tailwind)**
+- `12 Dec 2023` - **[Project Ideas: Agile 💡](https://notes.aliciasykes.com/thoughts/project-ideas-agile)**
+- ` 4 Dec 2023` - **[Trying out Solid.js 🍰](https://notes.aliciasykes.com/code/trying-out-solid-js)**
+- `19 Nov 2023` - **[50 ways to bring in extra cash as a developer  💰](https://notes.aliciasykes.com/thoughts/ways-to-earn-extra-cash-as-a-developer)**
 <!-- blog-feed end -->
 
 ## Reddit [![Reddit - u/lissy93](https://img.shields.io/badge/-Lissy93-ff4500?style=flat&logo=reddit&logoColor=white)](https://www.reddit.com/user/lissy93 "Reddit - u/lissy93") [![RSS Feed](https://img.shields.io/badge/-RSS-FFF?style=flat&logo=rss&logoColor=FFA500)](https://raw.githubusercontent.com/Lissy93/feeds/main/reddit.atom)
@@ -32,11 +32,11 @@
 
 ## GitHub [![GitHub - @Lissy93](https://img.shields.io/badge/-Lissy93-3a3a3a?style=flat&logo=GitHub&logoColor=white)](https://github.com/Lissy93 "GitHub - @Lissy93") [![RSS Feed](https://img.shields.io/badge/-RSS-FFF?style=flat&logo=rss&logoColor=FFA500)](https://raw.githubusercontent.com/Lissy93/feeds/main/github.atom)
 <!-- github-feed start -->
-- `20 Dec 2026` - **[lissy93 commented on pull request lissy93/email-comparison#72](https://github.com/lissy93/email-comparison/pull/72#discussion_r4995279625)**
-- `20 Dec 2026` - **[lissy93 closed an issue in dashy](https://github.com/lissy93/dashy/issues/2455)**
-- `20 Dec 2026` - **[lissy93 contributed to lissy93/dashy](https://github.com/lissy93/dashy/pull/2492)**
-- `20 Dec 2026` - **[lissy93 closed a pull request in awesome-privacy](https://github.com/lissy93/awesome-privacy/pull/957)**
-- `20 Dec 2026` - **[lissy93 contributed to lissy93/dashy](https://github.com/lissy93/dashy/pull/2492)**
+- `21 Dec 2026` - **[lissy93 closed an issue in web-check](https://github.com/lissy93/web-check/issues/395)**
+- `21 Dec 2026` - **[lissy93 contributed to lissy93/web-check](https://github.com/lissy93/web-check/pull/403)**
+- `21 Dec 2026` - **[lissy93 commented on an issue in web-check](https://github.com/lissy93/web-check/issues/140#issuecomment-7927685585)**
+- `21 Dec 2026` - **[lissy93 commented on an issue in web-check](https://github.com/lissy93/web-check/issues/395#issuecomment-7927676725)**
+- `21 Dec 2026` - **[lissy93 contributed to lissy93/web-check](https://github.com/lissy93/web-check/pull/403)**
 <!-- github-feed end -->
 
 ## YouTube [![YouTube - Alicia Sykes](https://img.shields.io/badge/-Alicia_Sykes-FF0000?style=flat&logo=youtube&logoColor=white)](https://youtube.com/@AliciaSykes "YouTube - Alicia Sykes") [![RSS Feed](https://img.shields.io/badge/-RSS-FFF?style=flat&logo=rss&logoColor=FFA500)](https://raw.githubusercontent.com/Lissy93/feeds/main/youtube.atom)
